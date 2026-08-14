@@ -35,3 +35,7 @@
 - Female students have a higher average performance than male students in this dataset.
 - Divya has the highest overall score.
 - Higher attendance is associated with better overall performance.
+
+## Dashboard Preview
+
+![Student Performance Analytics Dashboard](Screenshot%202026-08-14%20162654.png)
